@@ -1334,6 +1334,9 @@ void loop() {
 
 ## Week 13
 ### Week 13.1 - Look at final project plans, Blink without delay, Soldering and fabrication
+- Announcements
+	- IM Lab is closed Wednesday-Saturday for National Day 
+
 - Look at final project progress
   - Example final projects
     - [Are you stressed?](https://intro.nyuadim.com/author/az2177/)
