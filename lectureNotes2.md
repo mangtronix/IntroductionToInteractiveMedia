@@ -1408,8 +1408,6 @@ without using `delay()`:
 - Final project presentations!
 
 
-**Have a great summer!!!! Hope to see you in the Fall!**
-
 # IM Show
 ### Timeline
 - Sunday Dec 13 - Legislative Wednesday
