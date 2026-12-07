@@ -1423,8 +1423,7 @@ without using `delay()`:
   - All IM students must show at least one project (from across their classes)
   - **Your project must be up and running at 4:30pm**
   - Installations open 5-7pm
-  - Performances in Black Box 7-8pm
-  - Cleanup 8pm
+  - Cleanup 7pm
     - Equipment checked out from IM Lab must be returned and checked in (barcode scanned)
     - Clear your space
     - Help move tables, etc
