@@ -1398,6 +1398,7 @@ without using `delay()`:
 - Course feedback
 	- Fill out Course Feedback (check your email)
 - Work session
+- Can do user testing
 
 #### Homework
 - **Finish** your final project
